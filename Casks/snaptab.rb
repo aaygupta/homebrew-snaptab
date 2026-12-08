@@ -2,7 +2,7 @@ cask "snaptab" do
   version "1.0.0"
   sha256 "425118438527a6c4d55604f6baa97d862105dda8511c874d4aa541e08155f327"
 
-  url "https://github.com/aaygupta/SnapTab/releases/download/v#{version}/SnapT$
+  url "https://github.com/aaygupta/SnapTab/releases/download/v#{version}/SnapTab.dmg"
   name "SnapTab"
   desc "Minimal, fast, native window switcher"
   homepage "https://github.com/aaygupta/SnapTab"
